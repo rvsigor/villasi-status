@@ -1,7 +1,7 @@
 url: https://www.villasi.com.br
-status: up
-code: 200
-responseTime: 763
-lastUpdated: 2026-11-30T18:11:08.854Z
+status: down
+code: 503
+responseTime: 482
+lastUpdated: 2026-12-01T02:49:40.262Z
 startTime: 2026-10-15T12:24:02.300Z
 generator: Upptime <https://github.com/upptime/upptime>
